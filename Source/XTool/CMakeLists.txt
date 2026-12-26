@@ -14,7 +14,7 @@ FetchContent_Declare(gamemath
 )
 FetchContent_MakeAvailable(gamemath)
 
-SET(XTool_LINK_LIBS gamemath ZLIB::ZLIB)
+SET(XTool_LINK_LIBS gamemath ZLIB::ZLIB ${PERIMETER_SDL_LIBRARY})
 
 IF(OPTION_DISABLE_STACKTRACE)
     MESSAGE("Stacktrace: Disabled")

@@ -338,4 +338,3 @@ void MusicPlayer::FadeVolume(float time, float new_volume) {
         music_faded_out_pos = 0;
     }
 }
-

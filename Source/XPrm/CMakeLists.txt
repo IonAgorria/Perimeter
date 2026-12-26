@@ -34,4 +34,3 @@ ENDIF()
 target_link_libraries(XPrm PRIVATE ${XPrm_LINK_LIBS})
 
 target_compile_options(XPrm PRIVATE ${PERIMETER_COMPILE_OPTIONS})
-

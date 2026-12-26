@@ -139,7 +139,7 @@ void GraphOptions::load(const char* sectionName, const char* iniFileName) {
 
     //Get display modes for screens
     Vect2i smallest(0, 0);
-    SDL_DisplayMode* current = nullptr;
+    const SDL_DisplayMode* current = nullptr;
 #ifdef PERIMETER_SDL3
     int num_displays = 0;
     SDL_DisplayID* displays = SDL_GetDisplays(&num_displays);
